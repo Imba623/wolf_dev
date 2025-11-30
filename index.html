@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WolfDev | Лендинги, которые приносят деньги</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="matrix-bg"></div>
+    
+    <!-- Hero Section -->
+    <header class="hero">
+        <nav class="nav">
+            <div class="nav-brand">WOLF<span class="accent">DEV</span></div>
+            <div class="nav-links">
+                <a href="#cases">Кейсы</a>
+                <a href="#services">Услуги</a>
+                <a href="#contact">Контакты</a>
+            </div>
+        </nav>
+
+        <div class="hero-content">
+            <div class="glitch-container">
+                <h1 class="glitch" data-text="WOLFDEV">WOLFDEV</h1>
+            </div>
+            <p class="hero-subtitle">Создаю лендинги, которые <span class="accent">приносят заявки и деньги</span></p>
+            <p class="hero-desc">Специализация: разработка, подключение платежных систем и телеграм-уведомлений</p>
+            <button class="cta-button" onclick="scrollToContact()">
+                <span>Обсудить ваш проект</span>
+                <div class="button-glitch"></div>
+            </button>
+        </div>
+
+        <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+        </div>
+    </header>
+
+    <!-- Cases Section -->
+    <section id="cases" class="cases">
+        <h2 class="section-title">Мои <span class="accent">топ-кейсы</span></h2>
+        
+        <div class="case-grid">
+            <!-- Кейс 1 -->
+            <div class="case-card">
+                <div class="case-header">
+                    <h3>Конференция в ТГМУ</h3>
+                    <div class="case-badge">ТОП</div>
+                </div>
+                <p class="case-task"><strong>Задача:</strong> Привлекать платных участников на ежегодную конференцию</p>
+                <p class="case-solution"><strong>Решение:</strong> Лендинг с онлайн-оплатой и Telegram-уведомлениями</p>
+                <div class="case-result">
+                    <span class="result-text">200+ заявок и 300 000₽ с конференции ежегодно</span>
+                </div>
+                <div class="tech-stack">
+                    <span class="tech">Tilda</span>
+                    <span class="tech">Robokassa</span>
+                    <span class="tech">Telegram</span>
+                </div>
+                <a href="#" class="case-link" target="_blank" style="color: red;">Доступ будет открыт в марте</a>
+            </div>
+
+            <!-- Кейс 2 -->
+            <div class="case-card">
+                <div class="case-header">
+                    <h3>Центр психологии</h3>
+                    <div class="case-badge">Эффект</div>
+                </div>
+                <p class="case-task"><strong>Задача:</strong> Привлекать психологов на платные тренинги</p>
+                <p class="case-solution"><strong>Решение:</strong> Лендинг с ЮKassa и рассрочкой от Сбербанка</p>
+                <div class="case-result">
+                    <span class="result-text">50 заявок в месяц</span>
+                </div>
+                <div class="tech-stack">
+                    <span class="tech">Tilda</span>
+                    <span class="tech">ЮKassa</span>
+                    <span class="tech">Сбербанк</span>
+                </div>
+                <a href="https://ckipp.ru" class="case-link" target="_blank">Посмотреть сайт →</a>
+            </div>
+
+            <!-- Кейс 3 -->
+            <div class="case-card">
+                <div class="case-header">
+                    <h3>Студия 3D печати</h3>
+                    <div class="case-badge">Стабильно</div>
+                </div>
+                <p class="case-task"><strong>Задача:</strong> Генерация заявок для студии 3D печати</p>
+                <p class="case-solution"><strong>Решение:</strong> Продающий лендинг с формой захвата</p>
+                <div class="case-result">
+                    <span class="result-text">20-100 заявок в месяц</span>
+                </div>
+                <div class="tech-stack">
+                    <span class="tech">Tilda</span>
+                    <span class="tech">Forms</span>
+                </div>
+                <a href="https://art-mesh.ru" class="case-link" target="_blank">Посмотреть сайт →</a>
+            </div>
+    <!-- Кейс 4 -->
+            <div class="case-card">
+                <div class="case-header">
+                    <h3>Некомерческая организация</h3>
+                    <div class="case-badge">Соответствует</div>
+                </div>
+                <p class="case-task"><strong>Задача:</strong> Публикация отчётности НКО</p>
+                <p class="case-solution"><strong>Решение:</strong> Дешёвый сайт для выполнения грантов</p>
+                <div class="case-result">
+                    <span class="result-text">Публикация отчётности</span>
+                </div>
+                <div class="tech-stack">
+                    <span class="tech">Craftum</span>
+                </div>
+                <a href="https://dvpe.ru" class="case-link" target="_blank">Посмотреть сайт →</a>
+            </div>
+            </div>
+        </div>
+    </section>
+    
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <h2 class="section-title">Что я <span class="accent">делаю</span></h2>
+        
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">💻</div>
+                <h3>Разработка лендингов</h3>
+                <p>На Tilda, Craftum или чистый код под ваши задачи</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">💰</div>
+                <h3>Платежные системы</h3>
+                <p>Подключение ЮKassa, Robokassa, Сбербанк рассрочки</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">📱</div>
+                <h3>Telegram интеграция</h3>
+                <p>Уведомления о заявках прямо в мессенджер</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">⚡</div>
+                <h3>Веб-сервисы</h3>
+                <p>Кастомная разработка на Python/Django</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2 class="section-title">Для <span class="accent">связи</span></h2>
+        
+        <div class="contact-content">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <h3>Telegram</h3>
+                    <p>@Affvolk</p>
+                </div>
+                <div class="contact-item">
+                    <h3>Телефон</h3>
+                    <p>+79147902564</p>
+                </div>
+                <div class="contact-item">
+                    <h3>Email</h3>
+                    <p>nemo34150@mail.ru</p>
+                </div>
+                <div class="contact-item">
+                    <h3>GitHub</h3>
+                    <p>github.com/Imba623</p>
+                </div>
+            </div>
+            
+            <div class="cat">
+                <img src="cat.jpg" alt="">
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>2025 WolfDev. Все лучшее для вас</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
